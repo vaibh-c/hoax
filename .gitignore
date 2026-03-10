@@ -1,0 +1,43 @@
+# Node
+node_modules/
+.next/
+dist/
+build/
+.env*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+venv/
+.venv/
+env/
+.env/
+bin/
+lib/
+include/
+share/
+spec/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.tox/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+hoax-simulation/frontend/node_modules/
+hoax-simulation/backend/venv/
+hoax-simulation/backend/__pycache__/
